@@ -1,0 +1,2 @@
+# izel
+depolama yapma
